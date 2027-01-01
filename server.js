@@ -115,7 +115,7 @@ img.onerror=reject;
 img.src=url;
 });
 
-const predictions=await classifier(img);
+const predictions=await classifier(url);
 results.push(predictions);
 }finally{
 URL.revokeObjectURL(url);
